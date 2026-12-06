@@ -199,6 +199,7 @@ My Leetcode Jurney.
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nikhillanje/-My-Leetcode-/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/nikhillanje/-My-Leetcode-/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
+| [3884-first-matching-character-from-both-ends](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -432,6 +433,7 @@ My Leetcode Jurney.
 | [3612-process-string-with-special-operations-i](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3612-process-string-with-special-operations-i) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
+| [3884-first-matching-character-from-both-ends](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Number Theory
 |  |
 | ------- |
