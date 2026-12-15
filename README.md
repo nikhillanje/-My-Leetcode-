@@ -19,6 +19,7 @@ My Leetcode Jurney.
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0119-pascals-triangle-ii) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0198-house-robber) |
 | [0204-count-primes](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0204-count-primes) |
@@ -211,6 +212,7 @@ My Leetcode Jurney.
 | ------- |
 | [0020-valid-parentheses](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0020-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0084-largest-rectangle-in-histogram) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0232-implement-queue-using-stacks](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0234-palindrome-linked-list) |
 | [0402-remove-k-digits](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0402-remove-k-digits) |
@@ -232,6 +234,7 @@ My Leetcode Jurney.
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0070-climbing-stairs) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0204-count-primes) |
