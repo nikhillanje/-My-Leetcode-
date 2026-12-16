@@ -48,6 +48,7 @@ My Leetcode Jurney.
 | [0697-degree-of-an-array](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0697-degree-of-an-array) |
 | [0713-subarray-product-less-than-k](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0724-find-pivot-index) |
+| [0821-shortest-distance-to-a-character](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0821-shortest-distance-to-a-character) |
 | [0832-flipping-an-image](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0832-flipping-an-image) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0860-lemonade-change](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0860-lemonade-change) |
@@ -201,6 +202,7 @@ My Leetcode Jurney.
 | [0647-palindromic-substrings](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0647-palindromic-substrings) |
 | [0658-find-k-closest-elements](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0658-find-k-closest-elements) |
 | [0680-valid-palindrome-ii](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0680-valid-palindrome-ii) |
+| [0821-shortest-distance-to-a-character](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0821-shortest-distance-to-a-character) |
 | [0832-flipping-an-image](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0832-flipping-an-image) |
 | [0977-squares-of-a-sorted-array](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nikhillanje/-My-Leetcode-/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -423,6 +425,7 @@ My Leetcode Jurney.
 | [0709-to-lower-case](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0796-rotate-string) |
+| [0821-shortest-distance-to-a-character](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0821-shortest-distance-to-a-character) |
 | [0944-delete-columns-to-make-sorted](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0944-delete-columns-to-make-sorted) |
 | [1021-remove-outermost-parentheses](https://github.com/nikhillanje/-My-Leetcode-/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/nikhillanje/-My-Leetcode-/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
