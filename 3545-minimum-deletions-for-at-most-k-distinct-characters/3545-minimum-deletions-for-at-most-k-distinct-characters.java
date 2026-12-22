@@ -27,7 +27,7 @@ class Solution {
             while(map.size() > k){
 
                 // 1. Find the key with the smallest value
-                char minKey = '\0';
+                char minKey = ' ';
                 int temp = Integer.MAX_VALUE;
                for (Map.Entry<Character, Integer> entry : map.entrySet()) {
                   if (entry.getValue() < temp) {
