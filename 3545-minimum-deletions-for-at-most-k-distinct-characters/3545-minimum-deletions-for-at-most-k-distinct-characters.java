@@ -44,7 +44,6 @@ class Solution {
                 ans = ans + temp;
 
             }
-
         }
 
         return ans;
