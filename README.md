@@ -105,6 +105,7 @@ My Leetcode Jurney.
 | [3718-smallest-missing-multiple-of-k](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3731-find-missing-elements) |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
+| [3842-toggle-light-bulbs](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3903-smallest-stable-index-i) |
@@ -176,6 +177,7 @@ My Leetcode Jurney.
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3731-find-missing-elements) |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
+| [3842-toggle-light-bulbs](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
 | ------- |
@@ -316,6 +318,7 @@ My Leetcode Jurney.
 | [3718-smallest-missing-multiple-of-k](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3842-toggle-light-bulbs) |
 ## Tree
 |  |
 | ------- |
@@ -414,6 +417,7 @@ My Leetcode Jurney.
 | [3174-clear-digits](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3174-clear-digits) |
 | [3498-reverse-degree-of-a-string](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3498-reverse-degree-of-a-string) |
 | [3612-process-string-with-special-operations-i](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3612-process-string-with-special-operations-i) |
+| [3842-toggle-light-bulbs](https://github.com/nikhillanje/-My-Leetcode-/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
