@@ -7,6 +7,7 @@ My Leetcode Jurney.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0033-search-in-rotated-sorted-array) |
@@ -192,6 +193,7 @@ My Leetcode Jurney.
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0061-rotate-list) |
@@ -510,6 +512,7 @@ My Leetcode Jurney.
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0045-jump-game-ii) |
 | [0402-remove-k-digits](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0402-remove-k-digits) |
 | [0455-assign-cookies](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0455-assign-cookies) |
