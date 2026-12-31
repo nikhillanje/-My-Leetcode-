@@ -12,6 +12,7 @@ My Leetcode Jurney.
 | [0015-3sum](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0033-search-in-rotated-sorted-array) |
 | [0045-jump-game-ii](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0045-jump-game-ii) |
+| [0049-group-anagrams](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0074-search-a-2d-matrix) |
@@ -157,6 +158,7 @@ My Leetcode Jurney.
 |  |
 | ------- |
 | [0015-3sum](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0075-sort-colors) |
 | [0215-kth-largest-element-in-an-array](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0217-contains-duplicate) |
@@ -296,6 +298,7 @@ My Leetcode Jurney.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0049-group-anagrams) |
 | [0160-intersection-of-two-linked-lists](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0217-contains-duplicate) |
@@ -432,6 +435,7 @@ My Leetcode Jurney.
 | [0008-string-to-integer-atoi](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0008-string-to-integer-atoi) |
 | [0014-longest-common-prefix](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0049-group-anagrams) |
 | [0079-word-search](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/nikhillanje/-My-Leetcode-/tree/master/0344-reverse-string) |
